@@ -1,0 +1,15 @@
+{
+ "name": "fonix",
+ "version": "1.0.0",
+ "private": true,
+ "main": "server.js",
+ "engines": {
+  "node": ">=22.5"
+ },
+ "scripts": {
+  "start": "node server.js"
+ },
+ "dependencies": {
+  "ws": "^8.18.0"
+ }
+}
